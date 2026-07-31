@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>추추의 맛집 지도</title>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="header-content">
+      <h1>🗺️ 추추의 맛집 지도</h1>
+      <p class="subtitle">울산에서 추천하는 맛집과 가볼만한 곳을 담았어요</p>
+    </div>
+    <div class="filter-bar">
+      <button class="filter-btn active" data-category="all">전체</button>
+      <button class="filter-btn" data-category="food">🍽️ 울산 맛집</button>
+      <button class="filter-btn" data-category="spot">📍 가볼만한 곳</button>
+    </div>
+  </header>
+
+  <main>
+    <div id="map"></div>
+    <aside class="sidebar">
+      <h2>장소 목록</h2>
+      <ul id="place-list"></ul>
+    </aside>
+  </main>
+
+  <footer class="footer">
+    <p>Made with ❤️ by 추추 · 울산</p>
+  </footer>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
